@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phoenix</string>
+    <string name="phoenix_app">Phoenix App</string>
+    <string name="welcome_to_phoenix">Welcome To Phoenix</string>
+    <string name="currency_converter">Currency Converter</string>
+    <string name="convert_now">Convert Now</string>
+    <string name="exchange_rate_label">Exchange rate</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="you_send">You Send</string>
+    <string name="you_receive">You Receive</string>
+    <string name="enter_amount">Enter Amount</string>
+    <string name="default_result">0.00 GHS</string>
+    <string-array name="currencies">
+        <item>USD</item>
+        <item>GHS</item>
+        <item>EUR</item>
+    </string-array>
+</resources>
